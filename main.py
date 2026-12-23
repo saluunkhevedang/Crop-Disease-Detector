@@ -26,3 +26,4 @@ def load_tfds():
 
 def load_folder(data_dir):
     data_dir = pathlib.Path(data_dir)
+ opts = dict(image_size=(IMG_SIZE, IMG_SIZE), batch_size=None, label_mode="int", seed=SEED)

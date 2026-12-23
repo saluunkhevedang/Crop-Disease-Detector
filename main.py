@@ -28,3 +28,4 @@ def load_folder(data_dir):
     data_dir = pathlib.Path(data_dir)
  opts = dict(image_size=(IMG_SIZE, IMG_SIZE), batch_size=None, label_mode="int", seed=SEED)
  if (data_dir / "train").is_dir() and (data_dir / "valid").is_dir():
+ train = tf.keras.utils.image_dataset_from_directory(data_dir / "train", shuffle=True, **opts)
